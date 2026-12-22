@@ -1,45 +1,58 @@
-# Hotel Booking Cancellation Prediction
+﻿# Hotel Booking Cancellation Prediction
 
-## Project Overview
+A machine learning project to predict hotel booking cancellations
+and compare an independently developed model against a published
+Kaggle solution.
 
-This project is to develop and evaluate machine learning
-models for predicting hotel booking cancellations and compare it with existing published solution
+## Objective
 
-## Business Objective
-
-Predict booking cancellation risk to support hotel inventory decisions.
-
-## Project Objectives
-
-- Identify a suitable Kaggle dataset.
-- Reproduce an existing published Kaggle baseline.
-- Develop an independent machine learning solution.
-- Compare both models using consistent evaluation datasets.
-- Perform statistical analysis of model performance.
-- Maintain a reproducible and modular Python package.
-
-## Technology Stack
-
-- Python 3.11
-- Pandas
-- NumPy
-- Scikit-learn
-- SciPy
-- Matplotlib
-- Seaborn
-- Pytest
-- Ruff
-- Git and GitHub
-- Visual Studio Code
+Predict cancellation probabilities to support hotel inventory
+planning and occupancy forecasting.
 
 ## Dataset
 
-To be finalized.
+Hotel Booking Demand:
+https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
 
-## Published Baseline
+## Models
 
-To be finalized.
+- Model A: Published Random Forest baseline by Marcus Wingen.
+- Model B: Independently developed challenger model.
 
-## Experimental Results
+## Methodology
 
-Pending implementation and evaluation.
+- Exploratory data analysis
+- Data leakage prevention
+- Chronological dataset splitting
+- Feature engineering and preprocessing
+- Model training and evaluation
+- Statistical performance comparison
+
+## Technology Stack
+
+Python 3.11, Pandas, NumPy, Scikit-learn, SciPy, Matplotlib,
+Seaborn, Pytest, Ruff and GitHub.
+
+## Local Setup
+
+Create and activate a Python 3.11 virtual environment, then run:
+
+    python -m pip install -e ".[dev]"
+
+Download the dataset using the Kaggle CLI:
+
+    kaggle datasets download -d jessemostipak/hotel-booking-demand -p data/raw --unzip
+
+Run tests:
+
+    python -m pytest -v
+
+## Documentation
+
+- [Dataset](docs/dataset.md)
+- [Baseline Selection](docs/baseline_selection.md)
+- [Experiment Design](docs/experiment_design.md)
+
+## Results
+
+Pending model training and evaluation.

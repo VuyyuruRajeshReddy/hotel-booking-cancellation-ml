@@ -49,3 +49,7 @@ Thumbs.db
 
 # Directory placeholders
 !.gitkeep
+
+# External reference notebooks
+references/kaggle/*
+!references/kaggle/.gitkeep
