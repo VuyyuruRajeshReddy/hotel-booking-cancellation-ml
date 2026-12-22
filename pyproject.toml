@@ -12,7 +12,7 @@ requires-python = ">=3.11,<3.12"
 dependencies = [
     "numpy",
     "pandas",
-    "scikit-learn",
+    "scikit-learn", "catboost",
     "scipy",
     "matplotlib",
     "seaborn",

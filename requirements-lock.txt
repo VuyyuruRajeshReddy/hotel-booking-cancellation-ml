@@ -9,6 +9,7 @@ babel==2.19.0
 beautifulsoup4==4.15.0
 bleach==6.4.0
 build==1.6.1
+catboost==1.2.10
 certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
@@ -24,6 +25,7 @@ executing==2.3.0
 fastjsonschema==2.22.3
 fonttools==4.69.1
 fqdn==1.6.0
+graphviz==0.21
 h11==0.16.0
 httpcore2==2.18.1
 httpx2==2.18.1
@@ -81,6 +83,7 @@ pandocfilters==1.5.1
 parso==0.8.8
 pillow==13.0.0
 platformdirs==4.16.0
+plotly==7.2.0
 pluggy==1.7.0
 prometheus_client==0.27.0
 prompt_toolkit==3.0.53
