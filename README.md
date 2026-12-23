@@ -125,3 +125,14 @@ The baseline was adapted to the chronological split and feature
 restrictions used in this experiment.
 
 Raw data and trained model files are excluded from version control.
+
+## Data attribution
+
+The Hotel Booking Demand dataset is licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Original publication: Antonio, Almeida and Nunes (2019),
+[Hotel booking demand datasets](https://doi.org/10.1016/j.dib.2018.11.126).
+
+The dataset was modified through cleaning, feature engineering
+and chronological splitting for this experiment.

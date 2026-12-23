@@ -32,3 +32,21 @@ chronological split and leakage-aware feature restrictions.
 
 Published results have not yet been independently reproduced.
 Notebook reuse permissions are pending verification.
+
+## Reference notebook licensing
+
+The Kaggle metadata confirms that all three reference notebooks
+are publicly accessible and use the Hotel Booking Demand dataset.
+
+However, the downloaded notebook metadata does not specify
+their individual licenses.
+
+The notebooks were reviewed as references and are excluded
+from version control.
+
+The Random Forest baseline was adapted from Marcus Wingen's
+published approach using the experimental conditions and
+feature restrictions defined for this project.
+
+The original notebooks are not redistributed through this
+repository.
