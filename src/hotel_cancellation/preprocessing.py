@@ -72,7 +72,7 @@ def engineer_features(df):
     ).astype(int)
 
     df["booking_month"] = df["booking_date"].dt.month
-    df["booking_day_of_week"] = df["booking_date"].dt.dayofweek
+    df["booking_day_of_week"] = df["booking_date"].dt.day_of_week
     df["lead_time_log"] = np.log1p(df["lead_time"])
 
     return df
