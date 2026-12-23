@@ -8,6 +8,8 @@ version = "0.1.0"
 description = "Hotel booking cancellation prediction and comparative machine learning evaluation"
 readme = "README.md"
 requires-python = ">=3.11,<3.12"
+license = "MIT"
+license-files = ["LICENSE"]
 
 dependencies = [
     "numpy",

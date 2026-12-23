@@ -136,3 +136,15 @@ Original publication: Antonio, Almeida and Nunes (2019),
 
 The dataset was modified through cleaning, feature engineering
 and chronological splitting for this experiment.
+
+## License
+
+The original source code and documentation in this repository
+are licensed under the [MIT License](LICENSE).
+
+The Hotel Booking Demand dataset is separately licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+Third-party dependencies and reference materials retain their
+respective licenses. The original Kaggle notebooks and datasets
+are not redistributed through this repository.
