@@ -1,0 +1,9 @@
+{
+  "observed_auc_difference": -0.007148464327740078,
+  "confidence_level": 0.95,
+  "ci_lower": -0.013615491470002038,
+  "ci_upper": -0.0007962773929620319,
+  "one_sided_p_value": 0.9830084957521239,
+  "bootstrap_iterations": 2000,
+  "significant_improvement": false
+}
